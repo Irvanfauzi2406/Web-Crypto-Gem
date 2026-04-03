@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Community - Showcase Karya Terbaik</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h2><i class="fas fa-users"></i> PortComm</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">Tentang</a></li>
+                    <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                    <li><a href="#community" class="nav-link">Komunitas</a></li>
+                    <li><a href="#contact" class="nav-link">Kontak</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Showcase <span class="gradient-text">Karya Terbaik</span> Komunitas Kami</h1>
+                <p class="hero-desc">Bergabunglah dengan ribuan kreator yang telah memamerkan portofolio mereka di platform kami. Temukan inspirasi dan kolaborasi terbaik!</p>
+                <div class="hero-buttons">
+                    <a href="#portfolio" class="btn btn-primary">Lihat Portfolio</a>
+                    <a href="#community" class="btn btn-secondary">Gabung Komunitas</a>
+                </div>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <h3>5K+</h3>
+                    <p>Anggota Aktif</p>
+                </div>
+                <div class="stat-item">
+                    <h3>12K+</h3>
+                    <p>Portfolio</p>
+                </div>
+                <div class="stat-item">
+                    <h3>500+</h3>
+                    <p>Proyek Kolaborasi</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>Tentang <span class="gradient-text">Komunitas</span> Kami</h2>
+                <p>Platform untuk kreator berbagi karya dan membangun jaringan profesional</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <h3>Misi Kami</h3>
+                    <p>Kami hadir untuk menghubungkan kreator dengan peluang terbaik. Dari desainer, developer, hingga content creator - semua ada di sini.</p>
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-rocket"></i>
+                            <h4>Portfolio Gratis</h4>
+                            <p>Tampilkan karya terbaikmu tanpa biaya</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-users"></i>
+                            <h4>Networking</h4>
+                            <p>Temui kreator lain dan kolaborasi</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-award"></i>
+                            <h4>Kompetisi</h4>
+                            <p>Ikuti challenge bulanan dengan hadiah</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-users-cog"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2>Portfolio <span class="gradient-text">Terbaik</span></h2>
+                <p>Lihat karya-karya terbaik dari komunitas kami</p>
+            </div>
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="web">Web Design</button>
+                <button class="filter-btn" data-filter="uiux">UI/UX</button>
+                <button class="filter-btn" data-filter="graphic">Graphic</button>
+                <button class="filter-btn" data-filter="motion">Motion</button>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="web">
+                    <div class="portfolio-card">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop" alt="Web Project">
+                        <div class="portfolio-overlay">
+                            <h3>Modern Dashboard</h3>
+                            <p>Web Application</p>
+                            <div class="portfolio-links">
+                                <a href="#" class="link-icon"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="link-icon"><i class="fas fa-link"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="uiux">
+                    <div class="portfolio-card">
+                        <img src="https://images.unsplash.com/photo-1559028005-4c82cb1ce5d3?w=400&h=300&fit=crop" alt="UI/UX Project">
+                        <div class="portfolio-overlay">
+                            <h3>E-Commerce App</h3>
+                            <p>Mobile UI/UX Design</p>
+                            <div class="portfolio-links">
+                                <a href="#" class="link-icon"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="link-icon"><i class="fas fa-link"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="graphic">
+                    <div class="portfolio-card">
+                        <img src="https://images.unsplash.com/photo-1549576490-b0b4831e7a06?w=400&h=300&fit=crop" alt="Graphic Project">
+                        <div class="portfolio-overlay">
+                            <h3>Brand Identity</h3>
+                            <p>Logo & Branding</p>
+                            <div class="portfolio-links">
+                                <a href="#" class="link-icon"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="link-icon"><i class="fas fa-link"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="motion">
+                    <div class="portfolio-card">
+                        <img src="https://images.unsplash.com/photo-1547658719-da2b848c1f92?w=400&h=300&fit=crop" alt="Motion Project">
+                        <div class="portfolio-overlay">
+                            <h3>Product Animation</h3>
+                            <p>Motion Graphics</p>
+                            <div class="portfolio-links">
+                                <a href="#" class="link-icon"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="link-icon"><i class="fas fa-link"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="web">
+                    <div class="portfolio-card">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400&h=300&fit=crop" alt="Web Project">
+                        <div class="portfolio-overlay">
+                            <h3>Landing Page</h3>
+                            <p>Responsive Website</p>
+                            <div class="portfolio-links">
+                                <a href="#" class="link-icon"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="link-icon"><i class="fas fa-link"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="uiux">
+                    <div class="portfolio-card">
+                        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400&h=300&fit=crop" alt="UI/UX Project">
+                        <div class="portfolio-overlay">
+                            <h3>Social Media App</h3>
+                            <p>App Interface Design</p>
+                            <div class="portfolio-links">
+                                <a href="#" class="link-icon"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="link-icon"><i class="fas fa-link"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Section -->
+    <section id="community" class="community">
+        <div class="container">
+            <div class="section-header">
+                <h2>Komunitas <span class="gradient-text">Kreator</span></h2>
+                <p>Bergabunglah dan tunjukkan karyamu ke dunia</p>
+            </div>
+            <div class="community-grid">
+                <div class="community-card">
+                    <i class="fas fa-user-plus"></i>
+                    <h3>Daftar Gratis</h3>
+                    <p>Buat akun dan upload portofoliomu sekarang</p>
+                    <a href="#" class="btn btn-primary">Daftar Sekarang</a>
+                </div>
+                <div class="community-card">
+                    <i class="fas fa-star"></i>
+                    <h3>Dapatkan Feedback</h3>
+                    <p>Terima masukan dari kreator profesional</p>
+                    <a href="#" class="btn btn-primary">Upload Karya</a>
+                </div>
+                <div class="community-card">
+                    <i class="fas fa-handshake"></i>
+                    <h3>Cari Kolaborasi</h3>
+                    <p>Temukan partner untuk proyek impianmu</p>
+                    <a href="#" class="btn btn-primary">Cari Partner</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Hubungi <span class="gradient-text">Kami</span></h2>
+                <p>Ada pertanyaan? Mari berbicara!</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <h3>Email</h3>
+                        <p>hello@portcomm.id</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <h3>Telepon</h3>
+                        <p>+62 812 3456 7890</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Lokasi</h3>
+                        <p>Jakarta, Indonesia</p>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Nama Lengkap" required>
+                    <input type="email" placeholder="Email" required>
+                    <textarea placeholder="Pesan Anda" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3><i class="fas fa-users"></i> PortComm</h3>
+                    <p>Platform portfolio community untuk kreator Indonesia</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-dribbble"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="#">Portfolio</a>
+                    <a href="#">Komunitas</a>
+                    <a href="#">Event</a>
+                    <a href="#">Blog</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 PortComm. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
